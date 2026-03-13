@@ -1,0 +1,10 @@
+# 这个文件用于忽略本地运行和测试产生的临时文件，避免仓库变脏。
+
+__pycache__/
+.pytest_cache/
+.coverage
+*.pyc
+dist/
+build/
+*.egg-info/
+PACKED_CONTEXT.md
